@@ -25,4 +25,4 @@ class Order:
         print(self.quantity)
         print(self.status)
         pass
-    
+
